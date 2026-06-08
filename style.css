@@ -1,0 +1,93 @@
+body{
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding-top: 60px;
+}
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 340px;
+}
+h1 {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+}
+input{
+    padding: 12px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    width: 200px;
+    transition: all 0.3s ease;
+}
+input:focus{
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+button{
+    padding: 12px 18px;
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 5px;
+    box-shadow: 0 4px 10px rgba(255, 75, 43, 0.3);
+    transition: all 0.2s ease;
+}
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(255, 75, 43, 0.4);
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+li{
+    background: linear-gradient(90deg, #f3f4f6 0%, #fff 100%);
+    padding: 12px 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    font-weight: 500;
+    color: #4a5568;
+    border-left: 5px solid #00f2fe;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2 ease;
+    }
+li button{
+    background-color: #dc3545;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+li button:hover{
+    background-color: #bd2130;
+}
+#clearALLBtn {
+    margin-top: 15px;
+    background-color: #6c757d;
+    width: 100px;
+    padding: 8px;
+    font-size: 13px;
+}
+#clearALLBtn:hover {
+    background-color: #5a6268;
+}
